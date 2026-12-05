@@ -15,3 +15,11 @@ A minimal endless runner built with a `SubViewport` setup, featuring the animate
 - `scenes/player_cat.tscn` — The player character (`CharacterBody2D`) with `AnimatedSprite2D` (`run`, `jump`, and `idle` animations).
 - `scenes/obstacle.tscn` — Simple obstacle (`Area2D`) that moves left across the line.
 - `assets/cat/` — `Black-Idle.png` (12 frames, 48x48) and `Black-Run.png` (6 frames, 48x48).
+
+## Screenshots
+
+### Gameplay
+![Gameplay screenshot](screenshorts/image.png)
+
+### Godot editor
+![Godot editor screenshot](screenshorts/image%20copy.png)
